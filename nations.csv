@@ -1,0 +1,25 @@
+name, strength, continent, world_cup
+Brazil, 85, South America, yes
+Germany, 85, Europe, yes
+Argentina, 88, South America, yes
+France, 95, Europe, yes
+Italy, 80, Europe, yes
+Spain, 90, Europe, yes
+England, 85, Europe, yes
+Netherlands, 80, Europe, yes
+Portugal, 85, Europe, yes
+Belgium, 85, Europe, yes
+Uruguay, 80, South America, yes
+Croatia, 75, Europe, yes
+Colombia, 80, South America, yes
+Mexico, 75, North America, no
+Japan, 70, Asia, no
+South Korea, 70, Asia, no
+South Africa, 65, Africa, no
+Nigeria, 70, Africa, no
+Egypt, 65, Africa, no
+Ireland, 70, Europe, no
+Sweden, 75, Europe, yes
+China, 65, Asia, no
+Australia, 70, Oceania, no
+United States, 75, North America, yes
